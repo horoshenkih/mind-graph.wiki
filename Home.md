@@ -1,3 +1,6 @@
+## Литература
+[Онлайн-книга по D3.js](http://chimera.labs.oreilly.com/books/1230000000345/index.html)
+
 ## Примеры
 [Диаграмма предпочтений](http://www.delimited.io/blog/2013/12/8/chord-diagrams-in-d3)
 
